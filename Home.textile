@@ -8,4 +8,4 @@ We get a large number of email queries about SQLCipher, most of which we've answ
 
 h2. Development
 
-We encourage patches and contributions, please fork and send pull requests! If you have found a bug or ust want to submit a patch, please "create a new Issue on Github":http://github.com/sjlombardo/sqlcipher/issues.
+We encourage patches and contributions, please fork and send pull requests! If you have found a bug or just want to submit a patch, please "create a new Issue on Github":http://github.com/sjlombardo/sqlcipher/issues.
