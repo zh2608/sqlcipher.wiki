@@ -4,7 +4,7 @@ SQLCipher provides transparent, page-level encryption for SQLite databases. The 
 
 h2. Getting Help
 
-We get a large number of email queries about SQLCipher, most of which we've answered before. With that in mind, we've started a mailing list where users can find answers to questions already asked, search for known issues, and share tips. Please join "SQLCipher Users":http://groups.google.com/group/sqlcipher and post your questions there.
+We get a large number of email queries about SQLCipher, most of which we've answered before. With that in mind, we've started a mailing list where users can find answers to questions already asked, search for known issues, and share tips. Please join "SQLCipher Users":http://groups.google.com/group/sqlcipher and post your questions there, rather than emailing us directly.
 
 h2. Development
 
