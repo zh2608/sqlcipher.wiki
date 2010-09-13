@@ -2,6 +2,10 @@ h2. About SQLCipher
 
 SQLCipher provides transparent, page-level encryption for SQLite databases. The main website for SQLCipher is "over here":http://www.zetetic.net/products/sqlcipher. There is no mailing list for this project at the moment, but we will post major news to "our blog":http://www.zetetic.net/blog/.
 
-h2. Development and Support
+h2. Getting Help
 
-We encourage patches and contributions, please fork and send pull requests! If you need to file a bug or if you are having a problem with SQLCipher, please "create a new Issue on Github":http://github.com/sjlombardo/sqlcipher/issues.
+We get a large number of email queries about SQLCipher, most of which we've answered before. With that in mind, we've started a mailing list where users can find answers to questions already asked, lookup known issues, and share tips. Please join "SQLCipher Users":http://groups.google.com/group/sqlcipher and post your questions there.
+
+h2. Development
+
+We encourage patches and contributions, please fork and send pull requests! If you have found a bug or ust want to submit a patch, please "create a new Issue on Github":http://github.com/sjlombardo/sqlcipher/issues.
